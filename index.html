@@ -9,37 +9,79 @@
       font-family: -apple-system, BlinkMacSystemFont, sans-serif;
       background: #141416;
       color: #ffffff;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
       margin: 0;
       padding: 20px;
-      gap: 14px;
     }
     h1 {
       font-size: 22px;
-      margin: 0 0 10px;
+      text-align: center;
+      margin: 0 0 18px;
     }
-    a.btn {
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 14px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      color: #ffffff;
+      background: #222228;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid #32323c;
+    }
+    .card img {
       display: block;
       width: 100%;
-      max-width: 320px;
-      padding: 14px 18px;
-      background: #2b82e4;
-      color: #ffffff;
-      text-decoration: none;
-      text-align: center;
-      border-radius: 12px;
-      font-size: 16px;
+      height: 130px;
+      object-fit: cover;
+    }
+    .card-title {
+      padding: 10px;
+      font-size: 14px;
       font-weight: 600;
+      text-align: center;
     }
   </style>
 </head>
 <body>
   <h1>Выберите игру</h1>
-  <a class="btn" href="https://oberseneva.github.io/apalpador-card/">Apalpador</a>
-  <a class="btn" href="https://oberseneva.github.io/victory-cross/">VictoryCross</a>
+  <div class="grid">
+    <a class="card" href="https://oberseneva.github.io/apalpador-card/">
+      <img src="apalpador.jpg" alt="Игра 1">
+      <div class="card-title">Apalpador</div>
+    </a>
+
+    <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="victory.jpg" alt="Игра 2">
+      <div class="card-title">Victory Cross</div>
+    </a>
+      <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name3.jpg" alt="Игра 3">
+      <div class="card-title">Новое название 3</div>
+    </a>
+     <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name4.jpg" alt="Игра 4">
+      <div class="card-title">Новое название 4</div>
+    </a>
+     <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name5.jpg" alt="Игра 5">
+      <div class="card-title">Новое название 5</div>
+    </a> <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name6.jpg" alt="Игра 6">
+      <div class="card-title">Новое название 6</div>
+    </a>
+     <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name7.jpg" alt="Игра 7">
+      <div class="card-title">Новое название 7</div>
+    </a>
+     <a class="card" href="https://oberseneva.github.io/victory-cross/">
+      <img src="name7.jpg" alt="Игра 7">
+      <div class="card-title">Новое название 8</div>
+    </a>
+  </div>
 </body>
 </html>
